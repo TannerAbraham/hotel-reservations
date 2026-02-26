@@ -1,6 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import {FormControl, FormGroup} from '@angular/forms';
-import {HttpClient, HttpResponse,HttpHeaders} from "@angular/common/http";
+import {HttpClient, HttpHeaders} from "@angular/common/http";
 import { Observable } from 'rxjs';
 import {map} from "rxjs/operators";
 
@@ -14,6 +14,13 @@ import {map} from "rxjs/operators";
   styleUrls: ['./app.component.css']
 })
 export class AppComponent implements OnInit{
+
+  // C1B - Code to print the welcome message in French and English on the site
+  welcomeMessageEnglish$!: Observable<string>
+  welcomeMessageFrench$!: Observable<string>
+
+  // C3B - Code to announce the presentation w/ time zone conversions
+  announcePresentation$!: Observable<string>
 
   constructor(private httpClient:HttpClient){}
 
@@ -29,6 +36,14 @@ export class AppComponent implements OnInit{
   currentCheckOutVal!:string;
 
     ngOnInit(){
+
+      // C1B - Code to print the welcome message in French and English on the site
+      this.welcomeMessageFrench$ = this.httpClient.get(this.baseURL + '/welcome?lang=fr-CA', {responseType: 'text'} )
+      this.welcomeMessageEnglish$ = this.httpClient.get(this.baseURL + '/welcome?lang=en-US', {responseType: 'text'} )
+
+      // C3B - Code to add conference announcement
+      this.announcePresentation$ = this.httpClient.get(this.baseURL + '/presentation', {responseType: 'text'} )
+
       this.roomsearch= new FormGroup({
         checkin: new FormControl(' '),
         checkout: new FormControl(' ')
@@ -49,9 +64,12 @@ export class AppComponent implements OnInit{
     onSubmit({value,valid}:{value:Roomsearch,valid:boolean}){
       this.getAll().subscribe(
 
-        rooms => {console.log(Object.values(rooms)[0]);this.rooms=<Room[]>Object.values(rooms)[0]; }
-
-
+        rooms => {
+          console.log(Object.values(rooms)[0]);
+          this.rooms=<Room[]>Object.values(rooms)[0];
+          // C2 - Code to add the CAD/EUR "prices"
+          this.rooms.forEach( room => { room.priceCAD = room.price; room.priceEUR = room.price})
+        }
       );
     }
     reserveRoom(value:string){
@@ -99,6 +117,9 @@ export interface Room{
   id:string;
   roomNumber:string;
   price:string;
+  // C2 - Code to add the CAD/EUR "prices"
+  priceCAD:string;
+  priceEUR:string;
   links:string;
 
 }
@@ -138,4 +159,3 @@ var ROOMS: Room[]=[
   "links" : ""
 }
 ] */
-
