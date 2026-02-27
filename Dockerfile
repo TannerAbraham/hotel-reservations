@@ -1,4 +1,4 @@
-FROM openjdk:11
+FROM eclipse-temurin:17
 
 COPY ./D387_sample_code-0.0.2-SNAPSHOT.jar /usr/src/D387_sample_code-0.0.2-SNAPSHOT.jar
 
