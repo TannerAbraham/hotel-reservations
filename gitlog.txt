@@ -1,0 +1,71 @@
+commit 743972996fa303856a2fbd52ff9fd48bb378c523
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 20:50:59 2026 -0500
+
+    C3. Describe how you would deploy the current multithreaded Spring application to the cloud. Include the name of the cloud service provider you would use.
+
+commit f3585d79b103f4aa218596ec7da104bcaabfbb48
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 20:42:17 2026 -0500
+
+    C2. Test the Dockerfile
+
+commit 33b72f3ea2f467615a8a48c24e7232f173e38671
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 18:49:28 2026 -0500
+
+    C1. Build the Dockerfile to create a single image that includes all code, including modifications made in parts B1 to B3
+
+commit 7c31e9729c69e66c3bf4c57646338eeb277636cf
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 18:08:38 2026 -0500
+
+    B3. Display the time for an online live presentation held at the Landon Hotel
+
+commit 036882694749cf5ecbdc33a374807b33cf58877f
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 17:59:49 2026 -0500
+
+    B2. Modify the front end to display the price for a reservation in currency rates for U.S. dollars ($), Canadian dollars (C$), and euros (€)
+
+commit d390cab0aef41775904b72de4152965ede2435a9
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Thu Feb 26 17:44:50 2026 -0500
+
+    B1. Modify the Landon Hotel scheduling application for localization and internationalization
+
+commit 688767dde30f13b5ebcf1750ac9aa568fff1b090
+Author: Tanner Abraham <tabra99@wgu.edu>
+Date:   Tue Feb 24 22:53:21 2026 -0500
+
+    Initial commit
+
+commit 836db0edb8526ca73ed4d017b1befbe9f95449be
+Author: Emilio Miller <emilio.miller@siriusfederal.com>
+Date:   Wed Jul 17 02:49:14 2024 +0000
+
+    Corrected mispelling
+
+commit 1421e97acf9f47d76787819c3f3303071cd59316
+Author: Matt Alexander <matt@twocom.com>
+Date:   Thu Nov 9 16:43:07 2023 +0000
+
+    Update pom.xml - commented out redundant dependencies.
+
+commit 1b60ca3cd9c7a97dd347faf32cd9963e6c0e3f43
+Author: Zohar Sajith <zohar.sajith@cdw.com>
+Date:   Mon Feb 27 18:17:49 2023 +0000
+
+    Added Branching instructions to README
+
+commit 52e94018ac6f0eab2883de377a36d3d794c0d3c2
+Author: matt.alexander <matt.alexander@wgu.edu>
+Date:   Thu Feb 16 16:35:51 2023 -0500
+
+    Upload base project
+
+commit 6d77cc7bb3456f4804de2c3e13c9c2098e9afcdb
+Author: Emilio Miller <emilio.miller@siriusfederal.com>
+Date:   Thu Feb 16 21:20:20 2023 +0000
+
+    Upload ReadMe
